@@ -1,0 +1,11 @@
+batch,configurations,records,batch_wall_seconds,mapdl_elapsed_seconds,mapdl_errors,mapdl_warnings
+reference,320,320,124.75715099999798,124.516,0,198
+mesh,32,32,44.17098869998881,43.97,0,0
+step,18,18,32.27924259999418,32.09,0,18
+quality,14,14,61.450644399999874,61.222,0,2508
+fine_calibration,48,48,91.09073319999152,90.883,0,258
+fine_confirmation,32,32,66.52637459999823,66.322,0,0
+controlled,70,70,83.4733886999893,83.187,0,0
+load_path,4,64,,38.788,0,68
+harmonic,4,244,,52.588,0,0
+energy,4,4,,16.782,0,0
